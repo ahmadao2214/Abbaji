@@ -1,5 +1,6 @@
 export type SourceKind =
   | 'Government list'
+  | 'Government report'
   | 'University record'
   | 'Book'
   | 'Newspaper'
@@ -19,6 +20,7 @@ export interface Source {
 
 export const sourceKinds: SourceKind[] = [
   'Government list',
+  'Government report',
   'University record',
   'Book',
   'Newspaper',
@@ -60,15 +62,48 @@ export const sources: Source[] = [
     url: 'https://archive.org/details/dli.ernet.471671',
   },
   {
+    id: 'cl-129',
+    kind: 'Government list',
+    short: 'Civil List No. 129',
+    author: 'Government of Jammu and Kashmir',
+    title: 'Civil List No. 129, corrected to about October 1954',
+    year: '1954',
+    independence: 'Contemporary government list.',
+    read: 'The same entry again, in the Kashmir Education Service, with the same birth date and service dates. It is the last Civil List of the state on the Internet Archive.',
+    url: 'https://archive.org/details/dli.ernet.471673',
+  },
+  {
+    id: 'cabe-1971',
+    kind: 'Government report',
+    short: 'Committee on Examinations',
+    author: 'Central Advisory Board of Education and NCERT',
+    title: 'Report of the Committee on Examinations',
+    year: '1971',
+    independence: 'A national committee’s report, independent of the family and of the later biographies.',
+    read: 'The committee met people connected with education in Srinagar on 27 August 1970. Its list names him as Registrar, Kashmir University, with no surname. This confirms he was still Registrar in 1970.',
+    url: 'https://archive.org/details/dli.csl.1973',
+  },
+  {
     id: 'calendar-2010',
     kind: 'University record',
     short: 'University Calendar',
     author: 'University of Kashmir',
-    title: 'University Calendar 2010, Volume I, pages xviii–xix',
+    title: 'University Calendar 2010, Volume I, page xix',
     year: '2010',
     independence: 'The university’s own succession list. It gives no surname.',
     read: 'Read from the page image. The machine text garbles the name. The image reads: “4. Prof. Abdul Aziz — Sept1962 – 1971.” Prof. A. S. Dhar is the registrar immediately before him, and Prof. M. A. Chishti immediately after. The list begins with G. A. Ashai.',
     url: 'https://www.kashmiruniversity.net/download/UniCal.pdf',
+  },
+  {
+    id: 'ku-1975',
+    kind: 'University record',
+    short: 'Annual Report 1975–76',
+    author: 'University of Kashmir',
+    title: 'Sixth Annual Report, 1975–76, bound with the following year’s report',
+    year: '1976',
+    independence: 'The university’s own report. It gives no surname.',
+    read: 'Names Prof. Abdul Aziz as Principal of the M. E. T. Teachers’ College, Sopore, in 1975–76 and again in 1977. The report lists other men named Abdul Aziz, so this rests on the post, which matches the Sopore years in the books.',
+    url: 'https://archive.org/details/dli.ernet.509430',
   },
   {
     id: 'bhadarwah',
@@ -113,6 +148,17 @@ export const sources: Source[] = [
     independence: 'An obituary from one informant. Independent of the family site, not a service file.',
     read: 'Published 8 August 2016. He died in Jammu on Sunday, lived at Gogjibagh in Srinagar, and was survived by three sons and three daughters. The headline says 98. The article names Javid Ahmad, a pilot, and Altaf Ahmad, an engineer. It also says a daughter was killed in 1947 and that his hand was damaged.',
     url: 'https://kashmirlife.net/day31-witnessed-1947-massacre-of-jammu-muslims-ku-ex-registrar-dies-at-98-114045/',
+  },
+  {
+    id: 'greater-kashmir',
+    kind: 'Newspaper',
+    short: 'Greater Kashmir',
+    author: 'Showkat Rashid Wani',
+    title: 'Lest we forget',
+    year: '2021',
+    independence: 'A column by a member of the university’s staff, remembering former staff. It gives no surname or dates.',
+    read: 'Published 17 January 2021. Names Professor Abdul Aziz as Registrar and Controller of the Jammu and Kashmir University.',
+    url: 'https://www.greaterkashmir.com/opinion/lest-we-forget-6/',
   },
   {
     id: 'family',
