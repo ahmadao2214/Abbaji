@@ -19,10 +19,10 @@ export interface Source {
 }
 
 export const sourceKinds: SourceKind[] = [
+  'Book',
   'Government list',
   'Government report',
   'University record',
-  'Book',
   'Newspaper',
   'Family',
 ];
